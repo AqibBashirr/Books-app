@@ -1,15 +1,16 @@
 {
   "expo": {
-    "name": "my-first-mobile-app",
-    "slug": "my-first-mobile-app",
+    "name": "First App",
+    "slug": "first-app",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      // "package": "com.aqibb.firstapp",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -20,6 +21,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+      // "bundler": "metro"
+    },
+    "scheme": "myfirstmobileapp",
+    "experiments": {
+      "typedRoutes": true
+    },
+    
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ]
   }
 }

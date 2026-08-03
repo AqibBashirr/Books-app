@@ -1,0 +1,37 @@
+{
+  "$createdAt": "2026-07-29T06:45:20.714+00:00",
+  "$id": "6a69a17d0039121b84cb",
+  "$updatedAt": "2026-07-29T06:45:20.714+00:00",
+  "accessedAt": "2026-07-29T06:45:20.713+00:00",
+  "email": "aqibbashir2015@gmail.com",
+  "emailCanonical": "aqibbashir2015@gmail.com",
+  "emailIsCanonical": true,
+  "emailIsCorporate": false,
+  "emailIsDisposable": false,
+  "emailIsFree": true,
+  "emailVerification": false,
+  "impersonator": false,
+  "impersonatorUserId": null,
+  "labels": [],
+  "mfa": false,
+  "name": "Aqib Bashir",
+  "passwordUpdate": "2026-07-29T06:45:20.713+00:00",
+  "phone": "",
+  "phoneVerification": false,
+  "prefs": {},
+  "registration": "2026-07-29T06:45:20.713+00:00",
+  "status": true,
+  "targets": [
+    {
+      "$createdAt": "2026-07-29T06:45:20.743+00:00",
+      "$id": "6a69a180b57d41c18de7",
+      "$updatedAt": "2026-07-29T06:45:20.743+00:00",
+      "expired": false,
+      "identifier": "aqibbashir2015@gmail.com",
+      "name": "",
+      "providerId": null,
+      "providerType": "email",
+      "userId": "6a69a17d0039121b84cb"
+    }
+  ]
+}
